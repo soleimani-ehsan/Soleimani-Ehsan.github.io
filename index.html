@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ehsan Soleimani — Learning-Based Control for Multi-Agent Robotics</title>
+<meta name="description" content="PhD student in Electrical and Computer Engineering at UC Davis. Reinforcement learning and predictive control for quadrotor formations, multi-agent robotics, and human-robot interaction.">
+<link rel="canonical" href="https://soleimani-ehsan.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ehsan Soleimani — Learning-Based Control for Multi-Agent Robotics">
+<meta property="og:description" content="PhD student in Electrical and Computer Engineering at UC Davis. Reinforcement learning and predictive control for quadrotor formations, multi-agent robotics, and human-robot interaction.">
+<meta property="og:url" content="https://soleimani-ehsan.github.io/">
+<meta property="og:image" content="https://soleimani-ehsan.github.io/static/photo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:opsz,wght@6..72,200;6..72,300;6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="index.html">Ehsan Soleimani</a>
+    <ul>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="cv.pdf">CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="kicker rise" style="--d:.02s">Physical AI and multi-agent robotics</p>
+      <h1 class="name rise" style="--d:.05s">Ehsan<br>Soleimani</h1>
+      <p class="role rise" style="--d:.14s">PhD Student, Electrical &amp; Computer Engineering<br><b>University of California, Davis</b></p>
+      <p class="stmt rise" style="--d:.22s">I build control systems for machines that act in the physical world — teams of quadrotors and mobile robots that learn, stay provably safe, and coordinate from what they can sense locally.</p>
+      <nav class="plinks rise" style="--d:.30s" aria-label="Profiles">
+        <a href="https://scholar.google.com/citations?user=sabcQeYAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L1 8l11 6 9-4.9V17h2V8L12 2zM5 13.2V17c0 1.7 3.1 3 7 3s7-1.3 7-3v-3.8l-7 3.8-7-3.8z"/></svg>Google Scholar</a>
+        <a href="https://www.researchgate.net/profile/Ehsan-Soleimani-4"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm-1.3 5.3h2.9c2 0 3.2 1.1 3.2 2.8 0 1.3-.7 2.2-1.9 2.6l2.4 4H15l-2-3.6h-1.1v3.6h-2V7.3zm2 1.7v2.6h1c.9 0 1.4-.5 1.4-1.3S14.6 9 13.7 9h-1z"/></svg>ResearchGate</a>
+        <a href="https://orcid.org/0000-0002-9198-5794"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM8.6 7.2a1.1 1.1 0 110 2.2 1.1 1.1 0 010-2.2zm-.8 3.3h1.6v7H7.8v-7zm3.3 0h3.1c2.3 0 3.9 1.4 3.9 3.5s-1.6 3.5-3.9 3.5h-3.1v-7zm1.6 1.4v4.2h1.3c1.5 0 2.4-.8 2.4-2.1s-.9-2.1-2.4-2.1h-1.3z"/></svg>ORCID</a>
+        <a href="https://www.linkedin.com/in/ehsan-soleimani/"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11.02 5 2.5 2.5 0 01-.02-5zM3 9h4v12H3V9zm6 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.84 0-2.12 1.43-2.12 2.9V21H9V9z"/></svg>LinkedIn</a>
+        <a href="https://github.com/Soleimani-Ehsan"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 015 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.35 4.69-4.58 4.93.36.31.68.92.68 1.86l-.01 2.75c0 .27.18.58.69.48A10 10 0 0012 2z"/></svg>GitHub</a>
+        <a href="cv.pdf"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm0 2.5L17.5 8H14V4.5zM8 13h8v1.5H8V13zm0 3h8v1.5H8V16zm0-6h4v1.5H8V10z"/></svg>Curriculum vitae</a>
+      </nav>
+    </div>
+    <div class="rise" style="--d:.18s">
+      <div class="portrait" role="img" aria-label="Portrait of Ehsan Soleimani"></div>
+    </div>
+  </div>
+</header>
+
+<div class="band">
+  <canvas id="scan" aria-label="Illustrative sparse depth scan of a scene with a planned path running through it."></canvas>
+  <div class="cap"><b>Perception to action.</b> Illustrative sparse depth scan with a planned path threaded through the obstacles.</div>
+</div>
+
+<main id="main" class="wrap">
+
+<section id="methods" class="flush">
+  <h2>What I work on</h2>
+  <div class="methods">
+    <div><strong>Reinforcement learning for control</strong><span>Data-driven policies that keep convergence and stability guarantees</span></div>
+    <div><strong>Iterative learning control</strong><span>Adaptive forgetting factors for repetitive tasks under real disturbance</span></div>
+    <div><strong>Model predictive control</strong><span>Explicit and tube MPC for robustness at low online cost</span></div>
+    <div><strong>Formation &amp; distributed control</strong><span>Leader-follower coordination across quadrotor and mobile robot teams</span></div>
+    <div><strong>Game-theoretic multi-agent analysis</strong><span>Nash-equilibrium comparison of distributed and decentralised models</span></div>
+    <div><strong>Tools</strong><span>MATLAB/Simulink, Python, C/C++, guidance navigation and control</span></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p class="lead">I am a PhD student in Electrical and Computer Engineering at the University of California, Davis, supported by a graduate student researcher appointment and a fellowship. My research sits at the intersection of robotics, control theory, reinforcement learning, and multi-agent systems — specifically, how a team of autonomous machines can learn to coordinate without giving up the guarantees that make them safe to deploy.</p>
+  <p class="lead">Before Davis I was a researcher at Missouri University of Science and Technology, where I also spent more than a year as a teaching assistant for the control systems laboratory. I hold one bachelor's and two master's degrees in ECE, all specialising in control.</p>
+  <p class="lead">The systems I have worked on are quadrotor unmanned aerial vehicles, mobile robots, robot manipulation, and power systems such as drum-type boiler turbine plants.</p>
+</section>
+
+<section id="research">
+  <h2>Research</h2>
+  <div class="themes">
+    <div class="theme">
+      <h3>Learning-based control</h3>
+      <p>Reinforcement learning layered onto classical control so the guarantees survive. My work on forgetting-factor iterative learning control tunes the forgetting factor online with RL, giving faster convergence under non-repetitive disturbance while keeping a rigorous convergence proof.</p>
+    </div>
+    <div class="theme">
+      <h3>Multi-agent robotics and formation control</h3>
+      <p>Distributed coordination for teams of quadrotors and mobile robots — leader-follower formations, distributed versus decentralised architectures, and game-theoretic analysis of how routing decisions play out across a fleet.</p>
+    </div>
+    <div class="theme">
+      <h3>Safe and predictive control</h3>
+      <p>Keeping robots inside a safety envelope while they optimise. Cascade explicit tube MPC to cut online computation under wind and measurement noise, and barrier Lyapunov functions for set invariance across quadrotor formations.</p>
+    </div>
+    <div class="theme">
+      <h3>Human-robot interaction</h3>
+      <p>My doctoral work at Davis extends this toward autonomy with people in the loop: shared control, intent inference, and behaviour that stays interpretable and predictable when the least predictable element in the system is a person.</p>
+    </div>
+  </div>
+</section>
+
+<section id="selected">
+  <h2>Selected publications</h2>
+      <div class="pub">
+        <div class="pyear">2025</div>
+        <div>
+          <p class="ptitle">Data-Driven Reinforcement Learning-Based Forgetting Factor Iterative Learning Control</p>
+          <p class="pmeta">E. Soleimani et al. — IEEE Transactions on Automation Science and Engineering</p>
+          <div class="plk"><a href="https://ieeexplore.ieee.org/abstract/document/10879362">Paper</a></div>
+        </div>
+      </div>
+      <div class="pub">
+        <div class="pyear">2025</div>
+        <div>
+          <p class="ptitle">Safe Optimal Control of Quadrotor Formations Using Multilayer Neural Networks and Continual Learning</p>
+          <p class="pmeta">E. Soleimani et al. — International Journal of Adaptive Control and Signal Processing</p>
+          <div class="plk"><a href="https://onlinelibrary.wiley.com/doi/full/10.1002/acs.4020">Paper</a></div>
+        </div>
+      </div>
+  <a class="more" href="publications.html">All publications</a>
+</section>
+
+<section id="news">
+  <h2>News</h2>
+  <ul class="rows">
+    <li class="row"><div class="rwhen">2026</div><div><p>Began the PhD in Electrical and Computer Engineering at UC Davis.</p></div></li>
+    <li class="row"><div class="rwhen">2025</div><div><p>Paper published in <em>IEEE Transactions on Automation Science and Engineering</em>.</p></div></li>
+    <li class="row"><div class="rwhen">2025</div><div><p>Papers published in <em>International Journal of Adaptive Control and Signal Processing</em> and <em>Control Theory and Technology</em>.</p></div></li>
+  </ul>
+</section>
+
+<section id="awards">
+  <h2>Awards &amp; funding</h2>
+  <ul class="rows">
+    <li class="row"><div class="rwhen">2026&ndash;</div><div><p>Graduate Student Researcher appointment</p><p class="rsub">University of California, Davis</p></div></li>
+    <li class="row"><div class="rwhen">2026&ndash;</div><div><p class="todo">[Fellowship name]</p><p class="rsub">University of California, Davis</p></div></li>
+  </ul>
+</section>
+
+<section id="teaching">
+  <h2>Teaching</h2>
+  <ul class="rows">
+    <li class="row"><div class="rwhen"><span class="todo">years</span></div><div><p>Teaching Assistant &mdash; Control Systems Laboratory</p><p class="rsub">Missouri University of Science and Technology</p></div></li>
+  </ul>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <ul class="rows">
+    <li class="row"><div class="rwhen">2026&ndash;</div><div><p>PhD, Electrical &amp; Computer Engineering</p><p class="rsub">University of California, Davis</p></div></li>
+    <li class="row"><div class="rwhen"><span class="todo">year</span></div><div><p>MS, Electrical &amp; Computer Engineering</p><p class="rsub">Missouri University of Science and Technology</p></div></li>
+    <li class="row"><div class="rwhen"><span class="todo">year</span></div><div><p>MS, Electrical &amp; Computer Engineering (control)</p><p class="rsub todo">[Institution]</p></div></li>
+    <li class="row"><div class="rwhen"><span class="todo">year</span></div><div><p>BS, Electrical &amp; Computer Engineering</p><p class="rsub todo">[Institution]</p></div></li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="lead">I am always glad to hear from people working on learning-based control, multi-robot coordination, or anywhere autonomy meets people. Collaborations and visits welcome.</p>
+  <div class="cgrid">
+    <div><span>Email</span><a href="mailto:ehsansoleimani1998@gmail.com">ehsansoleimani1998@gmail.com</a></div>
+    <div><span>Office</span><span class="todo">[Building, room &mdash; UC Davis]</span></div>
+    <div><span>Scholar</span><a href="https://scholar.google.com/citations?user=sabcQeYAAAAJ&amp;hl=en">Google Scholar profile</a></div>
+    <div><span>ORCID</span><a href="https://orcid.org/0000-0002-9198-5794">0000-0002-9198-5794</a></div>
+    <div><span>GitHub</span><a href="https://github.com/Soleimani-Ehsan">github.com/Soleimani-Ehsan</a></div>
+  </div>
+</section>
+
+</main>
+
+<div class="wrap">
+  <footer>
+    <div>Ehsan Soleimani &mdash; Davis, California</div>
+    <div>Updated December 2026</div>
+  </footer>
+</div>
+<script>
+/* Sparse depth scan: ground points, three obstacles, a planned path.
+   Rotates slowly while visible; static frame if reduced motion is on. */
+(function(){
+  var cv=document.getElementById('scan'); if(!cv) return;
+  var ctx=cv.getContext('2d');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var seed=20261216;
+  function rnd(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;}
+
+  var pts=[];
+  for(var gx=-7.5;gx<=7.5;gx+=0.40){
+    for(var gz=-5.2;gz<=5.2;gz+=0.40){
+      if(rnd()>0.46) continue;
+      pts.push([gx+(rnd()-.5)*.12, 0, gz+(rnd()-.5)*.12, 0]);
+    }
+  }
+  function box(cx,cz,w,h,d,n){
+    var hw=w/2, hd=d/2, i, t, p;
+    /* vertical corner edges - these are what make it read as an object */
+    var corners=[[-hw,-hd],[hw,-hd],[hw,hd],[-hw,hd]];
+    for(i=0;i<n*0.34;i++){
+      var c=corners[Math.floor(rnd()*4)];
+      pts.push([c[0]+cx+(rnd()-.5)*.05, rnd()*h, c[1]+cz+(rnd()-.5)*.05, 1]);
+    }
+    /* top outline */
+    for(i=0;i<n*0.26;i++){
+      t=rnd(); var e=Math.floor(rnd()*4);
+      if(e===0)      p=[-hw+w*t, h, -hd];
+      else if(e===1) p=[ hw,     h, -hd+d*t];
+      else if(e===2) p=[ hw-w*t, h,  hd];
+      else           p=[-hw,     h,  hd-d*t];
+      pts.push([p[0]+cx+(rnd()-.5)*.04, p[1]+(rnd()-.5)*.04, p[2]+cz+(rnd()-.5)*.04, 1]);
+    }
+    /* sparse fill on the faces */
+    for(i=0;i<n*0.40;i++){
+      var f=Math.floor(rnd()*5), u=rnd()-.5, v=rnd()-.5;
+      if(f===0)      p=[u*w, h,        v*d];
+      else if(f===1) p=[-hw, rnd()*h,  v*d];
+      else if(f===2) p=[ hw, rnd()*h,  v*d];
+      else if(f===3) p=[u*w, rnd()*h, -hd];
+      else           p=[u*w, rnd()*h,  hd];
+      pts.push([p[0]+cx, p[1], p[2]+cz, 1]);
+    }
+  }
+  box(-3.3,-1.5,1.5,1.45,1.5,210);
+  box( 2.7, 1.3,1.9,0.95,1.5,210);
+  box( 0.5,-2.9,1.1,2.00,1.1,190);
+
+  var path=[];
+  for(var t=0;t<=1.0001;t+=0.02){
+    path.push([2.6*Math.sin(t*Math.PI*1.35)-0.9, 0.05, -5.0+10.0*t]);
+  }
+
+  var TILT=0.52, DIST=10.2, FL=520, W=0,H=0,dpr=1;
+  function project(p,rot){
+    var c=Math.cos(rot),s=Math.sin(rot);
+    var x=p[0]*c-p[2]*s, z=p[0]*s+p[2]*c, y=p[1]-0.75;
+    var ct=Math.cos(TILT), st=Math.sin(TILT);
+    var y2=y*ct-z*st, z2=y*st+z*ct+DIST;
+    if(z2<0.8) z2=0.8;
+    var f=FL/z2;
+    return [W/2+x*f, H/2-y2*f+H*0.06, z2];
+  }
+  function layout(){
+    dpr=Math.min(window.devicePixelRatio||1,2);
+    var r=cv.getBoundingClientRect(); W=r.width; H=r.height;
+    cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+
+  function frame(rot,scan){
+    ctx.clearRect(0,0,W,H);
+    var proj=[],i;
+    for(i=0;i<pts.length;i++){
+      var pr=project(pts[i],rot);
+      proj.push([pr[0],pr[1],pr[2],pts[i][3],pts[i][2]]);
+    }
+    proj.sort(function(a,b){return b[2]-a[2];});
+    for(i=0;i<proj.length;i++){
+      var q=proj[i];
+      if(q[0]<-40||q[0]>W+40||q[1]<-40||q[1]>H+40) continue;
+      var depth=Math.max(0,Math.min(1,(q[2]-7)/9));
+      var near=1-depth;
+      var hit=Math.max(0,1-Math.abs(q[4]-scan)/1.1);
+      var r=Math.max(0.65,(FL/q[2])*0.016+0.35);
+      var a=(q[3]===1? 0.34+near*0.44 : 0.16+near*0.30)+hit*0.5;
+      if(a>0.95)a=0.95;
+      var col=q[3]===1
+        ? 'rgba('+Math.round(150+105*hit)+','+Math.round(180+20*hit)+','+Math.round(214-40*hit)+','+a+')'
+        : 'rgba(111,168,214,'+a+')';
+      if(hit>0.55) col='rgba('+Math.round(232)+','+Math.round(198)+',107,'+a+')';
+      ctx.beginPath(); ctx.arc(q[0],q[1],r,0,6.2832); ctx.fillStyle=col; ctx.fill();
+    }
+    ctx.beginPath();
+    for(i=0;i<path.length;i++){
+      var pp=project(path[i],rot);
+      if(i===0)ctx.moveTo(pp[0],pp[1]); else ctx.lineTo(pp[0],pp[1]);
+    }
+    ctx.strokeStyle='rgba(232,198,107,.55)'; ctx.lineWidth=1.4; ctx.lineJoin='round';
+    ctx.shadowColor='rgba(232,198,107,.35)'; ctx.shadowBlur=7; ctx.stroke(); ctx.shadowBlur=0;
+  }
+
+  var rot=0.35, scan=-5.4, running=false, raf=null;
+  function loop(){
+    rot+=0.0019; scan+=0.055; if(scan>6.2) scan=-6.2;
+    frame(rot,scan);
+    raf=requestAnimationFrame(loop);
+  }
+  function start(){ if(running||reduce) return; running=true; loop(); }
+  function stop(){ running=false; if(raf) cancelAnimationFrame(raf); raf=null; }
+
+  layout(); frame(rot,reduce?0.4:-5.4);
+  if(!reduce && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(e){ e[0].isIntersecting?start():stop(); },{threshold:0.05}).observe(cv);
+  } else if(!reduce){ start(); }
+
+  var rt; window.addEventListener('resize',function(){
+    clearTimeout(rt); rt=setTimeout(function(){layout();frame(rot,scan);},160);
+  });
+})();
+</script>
+</body>
+</html>

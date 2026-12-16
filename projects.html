@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — Ehsan Soleimani</title>
+<meta name="description" content="Robotics and control projects by Ehsan Soleimani: multi-robot testbeds, distributed coordination experiments, and shared-autonomy studies.">
+<link rel="canonical" href="https://soleimani-ehsan.github.io/projects.html">
+<link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:opsz,wght@6..72,200;6..72,300;6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="index.html">Ehsan Soleimani</a>
+    <ul>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="projects.html" class="on">Projects</a></li>
+      <li><a href="cv.pdf">CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1 class="name rise" style="--d:.05s;font-size:clamp(2.5rem,6vw,3.75rem)">Projects</h1>
+    <p class="stmt rise" style="--d:.14s">Testbeds, simulations, and hardware — the systems behind the papers.</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+<section style="border-top:0;padding-top:0">
+
+<!-- ===========================================================
+     TO ADD A PROJECT: copy one .proj block.
+     For a photo, save it in static/ and set it as the background:
+       <div class="pimg" style="background-image:url('static/lab-1.jpg')"></div>
+     For a video clip, replace the .pimg div with:
+       <video class="pimg" src="static/demo.mp4" autoplay muted loop playsinline></video>
+     =========================================================== -->
+
+  <div class="projs">
+
+    <article class="proj">
+      <div class="pimg"><span>static/quadrotor-formation.jpg</span></div>
+      <div class="pbody">
+        <h3>Quadrotor formation control</h3>
+        <p>Leader-follower formations for teams of quadrotor UAVs, with barrier Lyapunov functions keeping every agent inside a safety envelope under disturbance.</p>
+        <div class="tags"><span>Formation control</span><span>Safety</span><span>Quadrotors</span></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="pimg"><span>static/rl-ilc.jpg</span></div>
+      <div class="pbody">
+        <h3>RL-tuned iterative learning control</h3>
+        <p>A forgetting-factor ILC scheme whose factor is optimised online by reinforcement learning, tested on quadrotor flight and a drum-type boiler turbine plant.</p>
+        <div class="tags"><span>Reinforcement learning</span><span>ILC</span><span>MATLAB</span></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="pimg"><span>static/tube-mpc.jpg</span></div>
+      <div class="pbody">
+        <h3>Cascade explicit tube MPC</h3>
+        <p>Explicit MPC wrapped in a tube controller for distributed aerial robot teams — robust to wind and inertia uncertainty at a fraction of the online compute.</p>
+        <div class="tags"><span>MPC</span><span>Multi-robot</span><span>Robustness</span></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="pimg"><span>static/lab.jpg</span></div>
+      <div class="pbody">
+        <h3 class="todo">[Robotics lab work at UC Davis]</h3>
+        <p>Replace this with your current lab work — the hardware, what you are building, and a photo or clip from the lab.</p>
+        <div class="tags"><span>Hardware</span><span>UC Davis</span></div>
+      </div>
+    </article>
+
+  </div></section>
+</main>
+
+<div class="wrap">
+  <footer>
+    <div>Ehsan Soleimani — Davis, California</div>
+    <div>Updated December 2026</div>
+  </footer>
+</div>
+</body>
+</html>
