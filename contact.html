@@ -42,17 +42,35 @@
 <main id="main" class="wrap">
 <section class="flush" style="padding-top:0">
 
-  <div class="cgrid" style="margin-top:0">
-    <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/ehsan-soleimani/">linkedin.com/in/ehsan-soleimani</a></div>
-    <div><span>ResearchGate</span><a href="https://www.researchgate.net/profile/Ehsan-Soleimani-4">ResearchGate profile</a></div>
-    <div><span>Scholar</span><a href="https://scholar.google.com/citations?user=sabcQeYAAAAJ&amp;hl=en">Google Scholar profile</a></div>
-    <div><span>ORCID</span><a href="https://orcid.org/0000-0002-9198-5794">0000-0002-9198-5794</a></div>
-    <div><span>GitHub</span><a href="https://github.com/Soleimani-Ehsan">github.com/Soleimani-Ehsan</a></div>
-    <div><span>Office</span><span class="todo">[Building, room &mdash; UC Davis]</span></div>
-  </div>
+  <form class="form" id="contactForm" action="https://formspree.io/f/maejpbek" method="POST">
+    <div class="field">
+      <label for="name">Your name</label>
+      <input type="text" id="name" name="name" required autocomplete="name" placeholder="Jane Okafor">
+    </div>
+    <div class="field">
+      <label for="email">Your email</label>
+      <input type="email" id="email" name="email" required autocomplete="email" placeholder="jane@university.edu">
+    </div>
+    <div class="field">
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" name="subject" placeholder="Collaboration on formation control">
+    </div>
+    <div class="field">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required placeholder="What would you like to discuss?"></textarea>
+    </div>
 
-  <!-- A message form used to live here. To bring it back, ask Claude for the
-       contact form again, or wire one up with https://formspree.io -->
+    <!-- spam trap: real people never fill this in -->
+    <div class="hp" aria-hidden="true">
+      <label for="company">Company</label>
+      <input type="text" id="company" name="_gotcha" tabindex="-1" autocomplete="off">
+    </div>
+
+    <button class="send" type="submit" id="sendBtn">Send message</button>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </form>
+
+  <p class="alt">I am also active on <a href="https://www.linkedin.com/in/ehsan-soleimani/">LinkedIn</a> &mdash; a message there reaches me just as well. My papers are on <a href="https://scholar.google.com/citations?user=sabcQeYAAAAJ&amp;hl=en">Google Scholar</a> and <a href="https://www.researchgate.net/profile/Ehsan-Soleimani-4">ResearchGate</a>, and my code is on <a href="https://github.com/Soleimani-Ehsan">GitHub</a>.</p>
 
 </section>
 </main>
@@ -63,5 +81,35 @@
     <div>Updated December 2026</div>
   </footer>
 </div>
+
+<script>
+(function(){
+  var f=document.getElementById('contactForm'),
+      s=document.getElementById('status'),
+      b=document.getElementById('sendBtn');
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    s.className='status'; s.textContent='Sending\u2026';
+    b.disabled=true;
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        if(r.ok){
+          f.reset();
+          s.className='status ok';
+          s.textContent='Thanks \u2014 your message is on its way. I\u2019ll reply soon.';
+        } else {
+          return r.json().then(function(d){
+            throw new Error((d.errors&&d.errors.map(function(x){return x.message;}).join(', '))||'Something went wrong.');
+          });
+        }
+      })
+      .catch(function(err){
+        s.className='status bad';
+        s.textContent='That didn\u2019t send \u2014 '+err.message+' Please try again, or reach me on LinkedIn.';
+      })
+      .finally(function(){ b.disabled=false; });
+  });
+})();
+</script>
 </body>
 </html>
