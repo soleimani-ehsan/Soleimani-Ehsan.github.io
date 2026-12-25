@@ -65,8 +65,20 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .kicker{font-size:.78rem;font-weight:600;color:var(--cool);margin:0 0 1.1rem;letter-spacing:.02em}
 .name{font-family:var(--serif);font-size:clamp(2.9rem,7.6vw,5rem);font-weight:200;
   letter-spacing:-.028em;line-height:.96;margin:0 0 1rem}
-.role{font-size:.9375rem;font-weight:500;color:var(--muted);margin:0 0 1.5rem;line-height:1.6}
-.role b{color:var(--fg);font-weight:600}
+.affil{font-size:.9375rem;font-weight:500;color:var(--muted);margin:0 0 1.5rem;line-height:1.6}
+.affil p{margin:0;text-wrap:balance}
+.affil p+p{margin-top:.15rem}
+.affil a{color:inherit;text-decoration:underline;text-decoration-color:transparent;
+  text-decoration-thickness:1px;text-underline-offset:.25em;transition:color .16s,text-decoration-color .16s}
+.affil a:hover,.affil a:focus-visible{color:var(--accent);text-decoration-color:currentColor}
+.affil .affil-univ{color:var(--fg);font-weight:600}
+.affil .affil-lab a{color:var(--accent)}
+.affil-sep{color:var(--dim);margin:0 .2em}
+.affil-adv{white-space:nowrap}
+@media(max-width:359px){  /* lab and advisor on their own lines */
+  .affil-sep{display:none}
+  .affil-adv{display:block}
+}
 .stmt{font-size:1.1875rem;line-height:1.6;margin:0 0 2rem;max-width:46ch;color:#CAD5E0;font-weight:400}
 
 .portrait{position:relative;aspect-ratio:3/4;border:1px solid var(--rule-2);border-radius:3px;
@@ -84,6 +96,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
   border:1px solid var(--rule-2);border-radius:2px;color:var(--fg);background:rgba(255,255,255,.012)}
 .plinks a:hover{border-color:var(--accent);color:var(--accent);background:rgba(232,198,107,.05)}
 .plinks svg{width:14px;height:14px;flex:none;opacity:.85}
+.hero .plinks{max-width:31rem}  /* seven buttons sit 4 + 3 rather than 5 + 2 */
+@media(max-width:359px){.hero .plinks a{padding:.46rem .55rem;font-size:.75rem}}
 
 /* ---------- perception band ---------- */
 .band{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
